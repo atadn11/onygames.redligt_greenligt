@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>بازی چراغ سبز، چراغ قرمز</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="game-container">
+        <h1>بازی چراغ سبز، چراغ قرمز</h1>
+        <p class="instructions">
+            وقتی عروسک سرش را برمی‌گرداند (چراغ سبز)، با زدن کلید Space حرکت کنید.<br />
+            وقتی سرش به سمت شماست (چراغ قرمز)، باید بایستید.<br />
+            اگر در زمان چراغ قرمز حرکت کنید، بازنده می‌شوید!
+        </p>
+
+        <div id="game-area" class="game-area">
+            <div id="character" class="character facing-away green-clothes">
+                <div class="doll-head">
+                    <div class="doll-hair"></div>
+                    <div class="doll-eye left-eye"></div>
+                    <div class="doll-eye right-eye"></div>
+                    <div class="doll-mouth"></div>
+                </div>
+                <div class="doll-body"></div>
+                <div class="doll-arm left"></div>
+                <div class="doll-arm right"></div>
+                <div class="doll-leg left"></div>
+                <div class="doll-leg right"></div>
+            </div>
+            <div id="player" class="player"></div>
+        </div>
+
+        <div id="message" class="message"></div>
+        <div id="game-status" class="game-status">
+            سطح: <span id="current-level">1</span> | وضعیت: <span id="status-text">منتظر شروع...</span>
+        </div>
+        <div class="score-info">
+            امتیاز (مراحل طی شده): <span id="score">0</span>
+        </div>
+        <button id="restart-button" style="display:none;">شروع مجدد</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
